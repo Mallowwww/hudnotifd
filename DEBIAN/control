@@ -1,0 +1,8 @@
+Package: hudnotifd
+Version: 0.0.1-1
+Section: admin
+Priority: optional
+Architecture: phoenix
+Maintainer: Mallowwww <mallowhorton@proton.me>
+Description: HUD Notification Daemon
+ Notification daemon using HUD Glasses
